@@ -1,0 +1,16 @@
+#Ejemplo de Unión
+A={1,2,3,4}
+B={3,4,5,6}
+C={"manzana,"banana", "pera","uva"}
+D={"banana, "kiwi","uva", ",mango"}
+E={3,5,6,7,8,9}
+
+union=A.union(B)
+union1 = C.union (D)
+union2= A.union(C)
+union3= A.union (D)
+union4 = A|B
+union5= C|B
+union6= A.union(B,C)
+union7= A|B|C
+
